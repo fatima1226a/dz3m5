@@ -1,0 +1,28 @@
+{
+    "items": [
+        {
+            "id": 1,
+            "name": "'Смартфон Samsung Galaxy S23'"
+        },
+        {
+            "id": 2,
+            "name": "'Ноутбук Apple MacBook Air M2'"
+        },
+        {
+            "id": 3,
+            "name": "'Планшет Xiaomi Pad 6'"
+        },
+        {
+            "id": 4,
+            "name": "'Беспроводные наушники Sony WH-1000XM5'"
+        },
+        {
+            "id": 5,
+            "name": "'Умные часы Apple Watch Series 9'"
+        },
+        {
+            "id": 6,
+            "name": "'Игровая приставка PlayStation 5'"
+        }
+    ]
+}
