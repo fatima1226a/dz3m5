@@ -14,7 +14,7 @@ const Card = ({images, name, id}) => {
         <WrapperCard>
             <img src={RandomImg} alt='' className={cls.image} />
             <p className={cls.title}>{name}</p>
-            <Button type="primary" onClick={onClick}>Primary Button</Button>
+            <Button type="primary" onClick={onClick}>Buy now</Button>
         </WrapperCard>
     </div>
   )
